@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Fruit Store</h1>
+    </header>
+    <div class="container">
+        <div class="fruit">
+            <img src="images/orange.jpeg" alt="Orange">
+            <h2>Orange</h2>
+            <p>Price: ₹40</p>
+            <button onclick="addToCart('Orange',40)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/pineapple.avif" alt="Pineapple">
+            <h2>Pineapple</h2>
+            <p>Price: ₹60</p>
+            <button onclick="addToCart('Pineapple',60)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/Grapes.jpeg" alt="Grapes">
+            <h2>Grapes</h2>
+            <p>Price: ₹90</p>
+            <button onclick="addToCart('Grapes',90)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/Watermelon.png" alt="Watermelon">
+            <h2>Watermelon</h2>
+            <p>Price: ₹70</p>
+            <button onclick="addToCart('Watermelon',70)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/guva.jpg" alt="Guava">
+            <h2>Guava</h2>
+            <p>Price: ₹35</p>
+            <button onclick="addToCart('Guava',35)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/kiwi.jpg" alt="Kiwi">
+            <h2>Kiwi</h2>
+            <p>Price: ₹120</p>
+            <button onclick="addToCart('Kiwi',120)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/Pomegranate.jpg" alt="Pomegranate">
+            <h2>Pomegranate</h2>
+            <p>Price: ₹110</p>
+            <button onclick="addToCart('Pomegranate',110)">Add to Cart</button>
+        </div>
+
+        <div class="fruit">
+            <img src="images/Papaya.jpg" alt="Papaya">
+            <h2>Papaya</h2>
+            <p>Price: ₹55</p>
+            <button onclick="addToCart('Papaya',55)">Add to Cart</button>
+        </div>
+    </div>
+    <div class="cart">
+        <h2>Cart</h2>
+        <table id="cartTable">
+            <thead>
+                <tr>
+                    <th>Fruit</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody id="cartItems">
+            </tbody>
+        </table>
+        <p>Total: ₹<span id="total">0</span></p>
+        <button id="placeOrderBtn">Place Order</button>
+    </div>
+    <div id="orderForm" style="display: none;">
+        <h2>Enter Your Details</h2>
+        <form id="customerForm">
+            <label for="name">Name:</label>
+            <input type="text" id="name" required><br><br>
+            <label for="address">Address:</label>
+            <textarea id="address" required></textarea><br><br>
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" required><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" required><br><br>
+            <button type="submit">Submit Order</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
