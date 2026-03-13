@@ -14,57 +14,89 @@
         <div class="fruit">
             <img src="images/orange.jpeg" alt="Orange">
             <h2>Orange</h2>
-            <p>Price: ₹40</p>
-            <button onclick="addToCart('Orange',40)">Add to Cart</button>
+            <p>Price: ₹40 per kg</p>
+            <select id="qty-Orange">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Orange',40, document.getElementById('qty-Orange').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/pineapple.avif" alt="Pineapple">
             <h2>Pineapple</h2>
-            <p>Price: ₹60</p>
-            <button onclick="addToCart('Pineapple',60)">Add to Cart</button>
+            <p>Price: ₹60 per kg</p>
+            <select id="qty-Pineapple">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Pineapple',60, document.getElementById('qty-Pineapple').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/Grapes.jpeg" alt="Grapes">
             <h2>Grapes</h2>
-            <p>Price: ₹90</p>
-            <button onclick="addToCart('Grapes',90)">Add to Cart</button>
+            <p>Price: ₹90 per kg</p>
+            <select id="qty-Grapes">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Grapes',90, document.getElementById('qty-Grapes').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/Watermelon.png" alt="Watermelon">
             <h2>Watermelon</h2>
-            <p>Price: ₹70</p>
-            <button onclick="addToCart('Watermelon',70)">Add to Cart</button>
+            <p>Price: ₹70 per kg</p>
+            <select id="qty-Watermelon">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Watermelon',70, document.getElementById('qty-Watermelon').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/guva.jpg" alt="Guava">
             <h2>Guava</h2>
-            <p>Price: ₹35</p>
-            <button onclick="addToCart('Guava',35)">Add to Cart</button>
+            <p>Price: ₹35 per kg</p>
+            <select id="qty-Guava">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Guava',35, document.getElementById('qty-Guava').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/kiwi.jpg" alt="Kiwi">
             <h2>Kiwi</h2>
-            <p>Price: ₹120</p>
-            <button onclick="addToCart('Kiwi',120)">Add to Cart</button>
+            <p>Price: ₹120 per kg</p>
+            <select id="qty-Kiwi">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Kiwi',120, document.getElementById('qty-Kiwi').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/Pomegranate.jpg" alt="Pomegranate">
             <h2>Pomegranate</h2>
-            <p>Price: ₹110</p>
-            <button onclick="addToCart('Pomegranate',110)">Add to Cart</button>
+            <p>Price: ₹110 per kg</p>
+            <select id="qty-Pomegranate">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Pomegranate',110, document.getElementById('qty-Pomegranate').value)">Add to Cart</button>
         </div>
 
         <div class="fruit">
             <img src="images/Papaya.jpg" alt="Papaya">
             <h2>Papaya</h2>
-            <p>Price: ₹55</p>
-            <button onclick="addToCart('Papaya',55)">Add to Cart</button>
+            <p>Price: ₹55 per kg</p>
+            <select id="qty-Papaya">
+                <option value="0.5">0.5 kg</option>
+                <option value="1" selected>1 kg</option>
+            </select>
+            <button onclick="addToCart('Papaya',55, document.getElementById('qty-Papaya').value)">Add to Cart</button>
         </div>
     </div>
     <div class="cart">
@@ -73,7 +105,9 @@
             <thead>
                 <tr>
                     <th>Fruit</th>
+                    <th>Quantity</th>
                     <th>Price</th>
+                    <th>Remove</th>
                 </tr>
             </thead>
             <tbody id="cartItems">

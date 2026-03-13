@@ -1,6 +1,6 @@
 let total = 0;
 
-function addToCart(name, price)
+function addToCart(name, basePrice, quantity)
 {
     let cart = document.getElementById("cartItems");
 
@@ -9,16 +9,34 @@ function addToCart(name, price)
     let nameCell = document.createElement("td");
     nameCell.textContent = name;
 
+    let qtyCell = document.createElement("td");
+    qtyCell.textContent = quantity + " kg";
+
+    let price = basePrice * parseFloat(quantity);
     let priceCell = document.createElement("td");
     priceCell.textContent = "₹" + price;
 
+    let removeCell = document.createElement("td");
+    let removeBtn = document.createElement("button");
+    removeBtn.textContent = "Remove";
+    removeBtn.onclick = function() { removeFromCart(row, price); };
+    removeCell.appendChild(removeBtn);
+
     row.appendChild(nameCell);
+    row.appendChild(qtyCell);
     row.appendChild(priceCell);
+    row.appendChild(removeCell);
 
     cart.appendChild(row);
 
     total += price;
 
+    document.getElementById("total").textContent = total;
+}
+
+function removeFromCart(row, price) {
+    row.remove();
+    total -= price;
     document.getElementById("total").textContent = total;
 }
 
